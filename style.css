@@ -1,0 +1,57 @@
+body {
+    /* distinct, modern font */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Light gray background to make the box pop */
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+/* Container Styling */
+.container {
+    text-align: center; /* Centers the text and inline-block elements */
+    margin-top: 50px;   /* Spacing from the top of the browser */
+    background: white;  /* White card effect */
+    padding: 40px;
+    border-radius: 15px; /* Rounded corners for the container */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Subtle shadow for depth */
+}
+
+/* Heading Styling */
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Color Box Styling */
+#color-box {
+    width: 300px;           
+    height: 300px;          
+    background-color: #3498db; 
+    margin: 20px auto;   
+    border-radius: 12px;    /* Slightly rounded corners for the box */
+    border: 2px solid #333; /* A border to define the edges */
+    transition: background-color 0.5s ease; /* Smooth transition effect when color changes */
+    box-shadow: 0 8px 10px rgba(0,0,0,0.2); /* Shadow to make the box look 3D */
+}
+
+/* Button Styling */
+#change-color-btn {
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background-color: #2c3e50; /* Dark blue-grey */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer; /* Changes cursor to pointer on hover */
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+/* Button Hover Effect */
+#change-color-btn:hover {
+    background-color: #1a252f;
+    transform: scale(1.05); /* Slightly grows the button on hover */
+}
